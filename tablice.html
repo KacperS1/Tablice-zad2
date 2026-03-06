@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="wynik"></p>
+    <p id="wynik2"></p>
+    <p id="wynik3"></p>
+    <p id="wynik4"></p>
+        <script>
+            const cars =["BMW","MERCEDES","VOLVO"];
+            document.getElementById("wynik").innerHTML = cars[0];
+            document.getElementById("wynik2").innerHTML = cars.length;
+            document.getElementById("wynik3").innerHTML = cars[0] + ", " + cars[1];
+            document.getElementById("wynik4").innerHTML = cars.join("<br>");
+        </script>
+</body>
+</html>
